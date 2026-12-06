@@ -1,5 +1,5 @@
 ---
-title: HP Lovecraft: Dagon
+title: "HP Lovecraft: Dagon"
 ---
 
 It's been a long time since I've actually written anything on this blog (uni!) so here's an essay I wrote in two hours back in July about one of Lovecraft's earliest stories. Enjoy! More stuff is in the pipeline for this blog — a short story I've been writing is to be uploaded here, as well as likely some more book reviews or essays about things which catch my fancy over the Yuletide season.
