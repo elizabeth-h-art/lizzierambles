@@ -17,3 +17,4 @@ Lovecraft's presentation of trauma and mental health seems incomplete when compa
 
 H.P. Lovecraft's "Dagon," written as early as 1917, contains a great deal of tropes which he would later draw on in other stories, from The Call of Cthulhu to At The Mountains of Madness. In a few short pages, Lovecraft here outlines an aesthetic which would soon come to define the limits of what can be called "cosmic horror," or "Lovecraftian horror." However, it is easy to see how many of the roots of this genre are somewhat problematic, not only in their colonial understandings of anthropology and archaeology, but also their lacklustre depictions of mental health. Modern stories that fall within the cosmic horror genre are often successful at reproducing the same kinds of fear of the unknown without resorting to ableist or racist tropes — a testament to the worth of this genre when it is not being used to espouse bigotry.
 
+[back to blog](/blog)
