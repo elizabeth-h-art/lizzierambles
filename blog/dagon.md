@@ -2,7 +2,7 @@
 title: HP Lovecraft: Dagon
 ---
 
-It's been a long time since I've actually written anything on this blog (uni!) so here's an essay I wrote back in July about one of Lovecraft's earliest stories. Enjoy!
+It's been a long time since I've actually written anything on this blog (uni!) so here's an essay I wrote in two hours back in July about one of Lovecraft's earliest stories. Enjoy! More stuff is in the pipeline for this blog — a short story I've been writing is to be uploaded here, as well as likely some more book reviews or essays about things which catch my fancy over the Yuletide season.
 
 H.P. Lovecraft's 1917 short story "Dagon," his first work to be published in Weird Tales (which would later become a consistent publisher of Lovecraft's work), relates a theme that would become commonplace in Lovecraft's work: the fear of unknown knowledge, which undermines the scientific method in favour of an ultimately incomprehensible universe. This theme is here communicated through representations of the sea and the exotic, and highlights this knowledge's traumatic impact on the protagonist. The following essay explores how Lovecraft communicates this mounting fear of the unknown, criticising it's orientalist notions of non-Western cultures as fearful, and analyses the presentation of trauma as it impacts the story's main character.
 
